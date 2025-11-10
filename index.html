@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Jack Lahti — Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <h1 class="site-title">Jack Lahti</h1>
+            <nav class="site-nav">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="container">
+                <h2>Welcome!</h2>
+                <p class="lead">I'm a data scientist focused on turning data into actionable insights.</p>
+                <a href="#about" class="btn">Learn more about me</a>
+            </div>
+        </section>
+
+        <section id="about" class="about container">
+            <h2>About Me</h2>
+            <p>Hi—I'm <strong>Jack Lahti</strong>. I'm a technically-minded professional with a strong foundation in
+                computer science,
+                mathematics, and IT systems. My background combines hands-on IT experience with formal education in
+                computer science
+                and engineering, giving me a unique perspective on technical problem-solving and data analysis.
+            </p>
+        </section>
+
+        <section id="education" class="education container">
+            <h2>Education</h2>
+            <div class="education-grid">
+                <div class="education-item">
+                    <h3>Itasca Community College</h3>
+                    <p class="degree">A.A. Degree, 2022</p>
+                </div>
+                <div class="education-item">
+                    <h3>University of Wisconsin Stout</h3>
+                    <p class="degree">Computer Science Studies, 2019-2020</p>
+                </div>
+                <div class="education-item">
+                    <h3>Itasca Community College</h3>
+                    <p class="degree">A.S. Engineering, 2019</p>
+                </div>
+            </div>
+            <div class="coursework">
+                <h3>Key Coursework</h3>
+                <ul>
+                    <li>Computer Science: Computer Science 1 & 2, Data Structures</li>
+                    <li>Mathematics: Calculus 1-3, Discrete Mathematics, Linear Algebra</li>
+                    <li>Physics: Physics 1 & 2</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="skills" class="skills container">
+            <h2>Skills</h2>
+            <p class="muted">Data science and related technical skills.</p>
+
+            <div class="skill-grid">
+                <div class="skill">
+                    <h3>Languages & Tools</h3>
+                    <ul>
+                        <li>Python</li>
+                        <li>Java</li>
+                        <li>C++</li>
+                        <li>Jupyter</li>
+                        <li>Git</li>
+                    </ul>
+                </div>
+
+                <div class="skill">
+                    <h3>Technical Skills</h3>
+                    <ul>
+                        <li>Computer Science Fundamentals</li>
+                        <li>Data Structures</li>
+                        <li>IT Systems & Troubleshooting</li>
+                        <li>Software Installation & Setup</li>
+                        <li>System Administration</li>
+                    </ul>
+                </div>
+
+                <div class="skill">
+                    <h3>Mathematics</h3>
+                    <ul>
+                        <li>Calculus (1-3)</li>
+                        <li>Linear Algebra</li>
+                        <li>Discrete Mathematics</li>
+                        <li>Physics</li>
+                        <li>Engineering Mathematics</li>
+                    </ul>
+                </div>
+
+                <div class="skill">
+                    <h3>Work Experience</h3>
+                    <ul>
+                        <li>IT Systems Support</li>
+                        <li>Software Deployment</li>
+                        <li>Inventory Management Systems</li>
+                        <li>Computer Hardware Setup</li>
+                        <li>Technical Troubleshooting</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact container">
+            <h2>Contact</h2>
+            <p>Want to work together? Replace with your contact details or a contact form.</p>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; <span id="year"></span> Jack Lahti. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Set current year
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Simple mobile nav toggle
+        const toggle = document.querySelector('.nav-toggle');
+        const nav = document.querySelector('.site-nav');
+        toggle.addEventListener('click', () => {
+            nav.classList.toggle('open');
+        });
+    </script>
+</body>
+
+</html>
